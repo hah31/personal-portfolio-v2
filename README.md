@@ -30,6 +30,6 @@ When you change `style.css`, bump the `?v=` number on its `<link>` in every page
 
 ## Going live
 
-This repo has no `CNAME` on purpose, so it doesn't fight the current site
-(`hah31/hashim-hassan.com`) for the domain. When v2 is ready, copy these files into
-that repo (keeping its `CNAME`), or move the `CNAME` file over here.
+This repo now has the `CNAME` (`hashim-hassan.com`), so GitHub Pages serves v2 at the
+domain. Remove the custom domain from the old `hah31/hashim-hassan.com` repo's Pages
+settings if it still claims it, or the two will fight over it.
