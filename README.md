@@ -10,7 +10,6 @@ Static HTML/CSS. No build step. Open any `.html` file in a browser to preview.
 | `work.html` | Project cards (stats + screenshots) + timeline | Filled |
 | `now.html` | What I'm focused on this month | Filled |
 | `story.html` | My story | Intro only |
-| `hot-takes.html` | Hot takes | Filled |
 | `quotes.html` | Quotes I've saved | Filled |
 | `resources.html` | Stuff I wish I knew about sooner | Filled |
 | `cars.html` | My favorite cars | Filled |
